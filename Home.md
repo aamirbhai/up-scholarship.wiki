@@ -3,7 +3,7 @@
 <!--StartFragment--><div><h1>UP Scholarship Status 2024-25: Scholarship Status Check और आवेदन की आसान जानकारी</h1>
 <h2>परिचय</h2>
 <p class="break-words" style="white-space: pre-wrap;">क्या आप <strong>Uttar Pradesh Scholarship</strong> के बारे में जानना चाहते हैं? यहाँ हम आपको <strong>UP Scholarship Status 2024-25</strong> की पूरी जानकारी आसान हिंदी में देंगे। चाहे आपको <strong>Scholarship status check</strong> करना हो, <strong>UP scholarship application</strong> करना हो, या <strong>Scholarship payment status</strong> देखना हो, सब कुछ यहाँ मिलेगा। <strong>UP scholarship portal</strong> पर जाकर आप अपनी पढ़ाई के लिए पैसों की मदद ले सकते हैं। चलिए शुरू करते हैं!</p>
-<p class="break-words" style="white-space: pre-wrap;"><img src="/images/up-scholarship-banner.jpg" alt="UP Scholarship Banner">
+<p class="break-words" style="white-space: pre-wrap;"><img src="https://upscholarship.ealanat.in/images/up-scholarship-banner.jpg" alt="UP Scholarship Banner">
 <em>Caption: UP Scholarship 2024-25: अपनी पढ़ाई को आसान बनाएं</em></p>
 <h3>महत्वपूर्ण लिंक</h3>
 <ul class="marker:text-secondary">
